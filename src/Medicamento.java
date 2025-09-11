@@ -11,6 +11,30 @@ public class Medicamento {
         this.generico = generico;
     }
 
+    public String getNome() {
+        return nome;
+    }
+
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
+
+    public double getPreco() {
+        return preco;
+    }
+
+    public void setPreco(double preco) {
+        this.preco = preco;
+    }
+
+    public boolean isGenerico() {
+        return generico;
+    }
+
+    public void setGenerico(boolean generico) {
+        this.generico = generico;
+    }
+
     public void comprarMedicamento() {
         System.out.println("Comprando medicamento: " + nome + " por R$" + preco);
     }
@@ -19,3 +43,5 @@ public class Medicamento {
         System.out.println("Parcelando compra do medicamento: " + nome);
     }
 }
+
+

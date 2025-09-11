@@ -13,6 +13,38 @@ public class Consulta {
         this.valor = valor;
     }
 
+    public String getMedico() {
+        return medico;
+    }
+
+    public void setMedico(String medico) {
+        this.medico = medico;
+    }
+
+    public String getEspecialidade() {
+        return especialidade;
+    }
+
+    public void setEspecialidade(String especialidade) {
+        this.especialidade = especialidade;
+    }
+
+    public String getData() {
+        return data;
+    }
+
+    public void setData(String data) {
+        this.data = data;
+    }
+
+    public double getValor() {
+        return valor;
+    }
+
+    public void setValor(double valor) {
+        this.valor = valor;
+    }
+
     public void agendarConsulta() {
         System.out.println("Agendando consulta com Dr(a). " + medico + " em " + data);
     }
@@ -21,3 +53,4 @@ public class Consulta {
         System.out.println("Consulta realizada com Dr(a). " + medico);
     }
 }
+

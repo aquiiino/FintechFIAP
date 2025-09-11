@@ -7,6 +7,14 @@ public class IAFinanceira {
         this.nomeAssistente = nomeAssistente;
     }
 
+    public String getNomeAssistente() {
+        return nomeAssistente;
+    }
+
+    public void setNomeAssistente(String nomeAssistente) {
+        this.nomeAssistente = nomeAssistente;
+    }
+
     public void analisarGastos() {
         System.out.println(nomeAssistente + " está analisando seus gastos em saúde...");
     }
@@ -15,4 +23,5 @@ public class IAFinanceira {
         System.out.println(nomeAssistente + " sugere economizar comprando genéricos ou usando cashback.");
     }
 }
+
 

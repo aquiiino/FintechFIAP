@@ -1,24 +1,37 @@
-public class Cliente {
-    private String nome;
+public class Cliente extends Pessoa {
     private String cpf;
     private String email;
-    private int idade;
 
     public Cliente() {}
 
     public Cliente(String nome, String cpf, String email, int idade) {
-        this.nome = nome;
+        super(nome, idade); // chama construtor da superclasse
         this.cpf = cpf;
         this.email = email;
-        this.idade = idade;
+    }
+
+    public String getCpf() {
+        return cpf;
+    }
+
+    public void setCpf(String cpf) {
+        this.cpf = cpf;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
     }
 
     public void cadastrarCliente() {
-        System.out.println("Cadastrando cliente: " + nome);
+        System.out.println("Cadastrando cliente: " + getNome());
     }
 
     public void atualizarDados() {
-        System.out.println("Atualizando dados do cliente: " + nome);
+        System.out.println("Atualizando dados do cliente: " + getNome());
     }
 }
 

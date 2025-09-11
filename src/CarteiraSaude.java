@@ -9,12 +9,31 @@ public class CarteiraSaude {
         this.cashback = cashback;
     }
 
+    public double getSaldo() {
+        return saldo;
+    }
+
+    public void setSaldo(double saldo) {
+        this.saldo = saldo;
+    }
+
+    public double getCashback() {
+        return cashback;
+    }
+
+    public void setCashback(double cashback) {
+        this.cashback = cashback;
+    }
+
     public void adicionarSaldo(double valor) {
-        System.out.println("Adicionando R$" + valor + " à carteira de saúde.");
+        saldo += valor;
+        System.out.println("Saldo atualizado: R$" + saldo);
     }
 
     public void usarCashback() {
-        System.out.println("Usando cashback de R$" + cashback);
+        saldo += cashback;
+        cashback = 0;
+        System.out.println("Cashback usado! Saldo atual: R$" + saldo);
     }
 }
 
